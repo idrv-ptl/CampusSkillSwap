@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Campus SkillSwap — Trade knowledge, not tuition</title>
+    <meta
+      name="description"
+      content="Campus SkillSwap helps students exchange skills, share knowledge, and grow together."
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="container nav-bar">
+        <a class="brand" href="index.html">
+          <span class="brand-mark">
+            <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 12a8 8 0 0 1 14.2-5" />
+              <path d="M18 3v4h-4" />
+              <path d="M20 12a8 8 0 0 1-14.2 5" />
+              <path d="M6 21v-4h4" />
+            </svg>
+          </span>
+          Campus SkillSwap
+        </a>
+        <button id="menuToggle" class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span><span></span>
+        </button>
+        <nav id="navLinks" class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="browse-skills.html">Browse Skills</a>
+          <a href="offer-skill.html">Offer a Skill</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <div class="nav-side">
+          <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode">
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4" /><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" /></svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z" /></svg>
+          </button>
+          <a class="btn btn-secondary nav-cta" href="offer-skill.html">Offer a Skill</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- ===== HERO ===== -->
+      <section class="hero">
+        <div class="container hero-content">
+          <div class="hero-copy fade-in">
+            <p class="eyebrow">Student-to-student learning</p>
+            <h1>Trade knowledge, build confidence, and grow your campus network.</h1>
+            <p class="lead">
+              Discover talented peers, share what you know, and turn everyday curiosity into a real skill exchange — no tuition, just trade.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="browse-skills.html">Browse Skills</a>
+              <a class="btn btn-secondary" href="offer-skill.html">Offer Your Skill</a>
+            </div>
+            <div class="hero-trust">
+              <div class="avatar-stack">
+                <span>JM</span><span>RK</span><span>SP</span><span>+</span>
+              </div>
+              <span>Joined by students across every major, every week</span>
+            </div>
+          </div>
+
+          <div class="hero-orbit fade-in delay-2">
+            <div class="orbit-ring ring-outer"></div>
+            <div class="orbit-ring ring-inner"></div>
+            <div class="orbit-core">
+              <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 12a8 8 0 0 1 14.2-5" />
+                <path d="M18 3v4h-4" />
+                <path d="M20 12a8 8 0 0 1-14.2 5" />
+                <path d="M6 21v-4h4" />
+              </svg>
+            </div>
+            <div class="orbit-node n1"><div class="node-avatar">PY</div>Python Tutoring</div>
+            <div class="orbit-node n2"><div class="node-avatar">UX</div>Figma &amp; UX</div>
+            <div class="orbit-node n3"><div class="node-avatar">PS</div>Public Speaking</div>
+            <div class="orbit-node n4"><div class="node-avatar">GT</div>Guitar Basics</div>
+            <div class="orbit-node n5"><div class="node-avatar">RS</div>Resume Review</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="home-search-section fade-in" aria-label="Find a skill">
+        <div class="container home-search-card">
+          <div>
+            <p class="eyebrow">Start with a spark</p>
+            <h2>What would you like to learn?</h2>
+          </div>
+          <a class="search-launcher" href="browse-skills.html" aria-label="Browse skills">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+            <span>Search a skill, topic, or mentor</span><b>Browse</b>
+          </a>
+        </div>
+      </section>
+
+      <!-- ===== STATS ===== -->
+      <section class="stats-band">
+        <div class="container">
+          <div class="stats-grid fade-in">
+            <div class="stat-item">
+              <div class="stat-num">1,200+</div>
+              <div class="stat-label">Skills listed</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-num">3,400+</div>
+              <div class="stat-label">Students matched</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-num">40+</div>
+              <div class="stat-label">Campuses</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-num">4.9/5</div>
+              <div class="stat-label">Average rating</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== FEATURED SKILLS ===== -->
+      <section class="section">
+        <div class="container">
+          <div class="section-heading fade-in">
+            <p class="eyebrow">Featured this week</p>
+            <h2>Skills your peers are swapping right now</h2>
+          </div>
+          <div class="card-grid">
+            <article class="info-card cat-communication fade-in">
+              <div class="card-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 12h8M8 8h5M21 12a9 9 0 1 1-4.9-8" /><path d="M21 3v6h-6" /></svg>
+              </div>
+              <h3>Public Speaking Coaching</h3>
+              <p>Lose the notecards. Practice storytelling and delivery with a peer who's judged three debate finals.</p>
+            </article>
+            <article class="info-card fade-in delay-1">
+              <div class="card-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5" /><line x1="12" y1="19" x2="20" y2="19" /></svg>
+              </div>
+              <h3>Python for Beginners</h3>
+              <p>Go from zero to your first working script with a CS senior who TA's the intro course.</p>
+            </article>
+            <article class="info-card cat-design fade-in delay-2">
+              <div class="card-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1" /><rect x="14" y="3" width="7" height="7" rx="1" /><rect x="14" y="14" width="7" height="7" rx="1" /><rect x="3" y="14" width="7" height="7" rx="1" /></svg>
+              </div>
+              <h3>Figma &amp; Product Design</h3>
+              <p>Learn wireframing, prototyping, and how to defend your design choices in a critique.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== CATEGORIES ===== -->
+      <section class="section alt-section">
+        <div class="container">
+          <div class="section-heading center fade-in" style="margin-left:auto;margin-right:auto;">
+            <p class="eyebrow">Popular categories</p>
+            <h2>Find a skill that fits your next goal</h2>
+          </div>
+          <div class="card-grid">
+            <article class="info-card cat-design fade-in">
+              <div class="card-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a10 10 0 1 0 10 10 4 4 0 0 1-5-5 4 4 0 0 1-5-5" /></svg>
+              </div>
+              <h3>Design</h3>
+              <p>UI/UX, branding, and presentation polish.</p>
+            </article>
+            <article class="info-card fade-in delay-1">
+              <div class="card-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6" /><polyline points="8 6 2 12 8 18" /></svg>
+              </div>
+              <h3>Technology</h3>
+              <p>Web development, coding basics, and automation.</p>
+            </article>
+            <article class="info-card cat-communication fade-in delay-2">
+              <div class="card-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" /></svg>
+              </div>
+              <h3>Communication</h3>
+              <p>Public speaking, interview prep, and storytelling.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== WHY CHOOSE ===== -->
+      <section class="section">
+        <div class="container two-column">
+          <div class="fade-in">
+            <p class="eyebrow">Why choose SkillSwap</p>
+            <h2>Built for students who'd rather trade than pay</h2>
+            <p>
+              Search for peers who teach what you want, offer guidance in your own area of strength, and set up a session that works for both of you — all without a subscription.
+            </p>
+            <div class="feature-list">
+              <div class="feature-item">
+                <div class="feature-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3 7h7l-5.5 4.5L18.5 21 12 16.8 5.5 21l2-7.5L2 9h7z" /></svg>
+                </div>
+                <div class="feature-copy">
+                  <h3>Verified campus peers</h3>
+                  <p>Every listing comes from a fellow student — no strangers, no gatekeeping.</p>
+                </div>
+              </div>
+              <div class="feature-item">
+                <div class="feature-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" /><polyline points="12 7 12 12 16 14" /></svg>
+                </div>
+                <div class="feature-copy">
+                  <h3>Flexible scheduling</h3>
+                  <p>Sessions happen on your terms — between classes, on weekends, whenever works.</p>
+                </div>
+              </div>
+              <div class="feature-item">
+                <div class="feature-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12V8a2 2 0 0 0-2-2h-3l-2-2h-2L9 6H6a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h6" /><circle cx="17" cy="17" r="4" /><path d="m19.5 19.5 2 2" /></svg>
+                </div>
+                <div class="feature-copy">
+                  <h3>Zero cost to trade</h3>
+                  <p>Swap skill for skill, or just pay it forward — no fees change hands on SkillSwap.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="steps fade-in delay-2">
+            <div class="step-item">
+              <span class="step-num">01</span>
+              <div class="step-copy"><strong>Explore available skills</strong><span>Search or filter by category to see who's teaching what.</span></div>
+            </div>
+            <div class="step-item">
+              <span class="step-num">02</span>
+              <div class="step-copy"><strong>Connect with a student mentor</strong><span>Reach out directly by email to set up your first session.</span></div>
+            </div>
+            <div class="step-item">
+              <span class="step-num">03</span>
+              <div class="step-copy"><strong>Share knowledge and build momentum</strong><span>Learn, then list your own skill so someone else can too.</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== CTA ===== -->
+      <section class="section testimonials-section">
+        <div class="container">
+          <div class="section-heading center fade-in">
+            <p class="eyebrow">Student stories</p>
+            <h2>Small exchanges. Lasting confidence.</h2>
+          </div>
+          <div class="testimonial-grid">
+            <figure class="testimonial-card fade-in">
+              <blockquote>“My first Figma session turned into a design partner for our capstone. It felt easy to find the right person.”</blockquote>
+              <figcaption><span class="quote-avatar">AR</span><span><strong>Aisha R.</strong><small>Product design student</small></span></figcaption>
+            </figure>
+            <figure class="testimonial-card fade-in delay-1">
+              <blockquote>“I taught Python on Tuesdays and learned public speaking on Thursdays. That’s a pretty great deal.”</blockquote>
+              <figcaption><span class="quote-avatar violet">MN</span><span><strong>Mateo N.</strong><small>Computer science student</small></span></figcaption>
+            </figure>
+            <figure class="testimonial-card fade-in delay-2">
+              <blockquote>“The people here genuinely want you to win. I left every session with something I could use right away.”</blockquote>
+              <figcaption><span class="quote-avatar teal">SK</span><span><strong>Sana K.</strong><small>Business student</small></span></figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="cta-band fade-in">
+            <h2>Ready to make your first trade?</h2>
+            <p>Whether you're looking to learn or teach, your next campus connection is one listing away.</p>
+            <div class="cta-actions">
+              <a class="btn btn-primary" href="browse-skills.html">Browse Skills</a>
+              <a class="btn btn-secondary" href="offer-skill.html">Offer Your Skill</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a class="brand" href="index.html">
+              <span class="brand-mark">
+                <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 12a8 8 0 0 1 14.2-5" /><path d="M18 3v4h-4" /><path d="M20 12a8 8 0 0 1-14.2 5" /><path d="M6 21v-4h4" />
+                </svg>
+              </span>
+              Campus SkillSwap
+            </a>
+            <p>A student-run exchange where knowledge is the only currency. Learn something new, teach something you know.</p>
+          </div>
+          <div class="footer-col">
+            <h4>About</h4>
+            <span>Our mission</span>
+            <span>How it works</span>
+            <span>Campus partners</span>
+          </div>
+          <div class="footer-col">
+            <h4>Quick Links</h4>
+            <a href="browse-skills.html">Browse Skills</a>
+            <a href="offer-skill.html">Offer a Skill</a>
+            <a href="contact.html">Contact</a>
+          </div>
+          <div class="footer-col">
+            <h4>GitHub</h4>
+            <a href="https://github.com" target="_blank" rel="noopener">Project repo</a>
+            <a href="https://github.com" target="_blank" rel="noopener">Report an issue</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>© 2026 Campus SkillSwap</p>
+          <a href="contact.html">Contact us</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="js/theme.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
