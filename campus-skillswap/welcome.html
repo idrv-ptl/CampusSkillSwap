@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#080712" />
+    <title>Welcome | Campus SkillSwap</title>
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body class="welcome-body">
+    <main class="welcome-screen" id="welcomeScreen">
+      <div class="welcome-noise" aria-hidden="true"></div>
+      <div class="welcome-orb welcome-orb-one" aria-hidden="true"></div>
+      <div class="welcome-orb welcome-orb-two" aria-hidden="true"></div>
+      <div class="welcome-grid" aria-hidden="true"></div>
+      <div class="welcome-content">
+        <a class="welcome-brand" href="index.html" aria-label="Campus SkillSwap home">
+          <span class="welcome-logo">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 12a8 8 0 0 1 14.2-5" /><path d="M18 3v4h-4" />
+              <path d="M20 12a8 8 0 0 1-14.2 5" /><path d="M6 21v-4h4" />
+            </svg>
+          </span>
+          <span>Campus SkillSwap</span>
+        </a>
+        <div class="welcome-copy">
+          <p class="welcome-kicker"><span></span>Built for curious students</p>
+          <h1>Learn.<br /><em>Teach.</em><br />Grow Together.</h1>
+          <p class="welcome-lead">Campus SkillSwap helps students connect, share knowledge, and learn skills together.</p>
+          <div class="welcome-actions">
+            <button id="enterCampusBtn" class="btn btn-primary">Start Exploring <span aria-hidden="true">→</span></button>
+            <a class="welcome-learn" href="#welcomeDetails">Learn more <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+        <div class="skill-particles" aria-hidden="true">
+          <span class="skill-chip chip-code">&lt;/&gt; Code</span><span class="skill-chip chip-design">✦ Design</span>
+          <span class="skill-chip chip-speak">◌ Speak</span><span class="skill-chip chip-music">♫ Music</span><span class="skill-chip chip-data">⌘ Data</span>
+        </div>
+        <div class="welcome-proof" id="welcomeDetails">
+          <div><strong>1,200+</strong><span>skills shared</span></div>
+          <div><strong>40+</strong><span>campuses connected</span></div>
+          <div><strong>100%</strong><span>student-powered</span></div>
+        </div>
+      </div>
+    </main>
+    <script src="js/welcome.js"></script>
+  </body>
+</html>

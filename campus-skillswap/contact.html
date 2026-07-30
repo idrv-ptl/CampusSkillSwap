@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | Campus SkillSwap</title>
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="container nav-bar">
+        <a class="brand" href="index.html">
+          <span class="brand-mark">
+            <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 12a8 8 0 0 1 14.2-5" /><path d="M18 3v4h-4" /><path d="M20 12a8 8 0 0 1-14.2 5" /><path d="M6 21v-4h4" />
+            </svg>
+          </span>
+          Campus SkillSwap
+        </a>
+        <button id="menuToggle" class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span><span></span>
+        </button>
+        <nav id="navLinks" class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="browse-skills.html">Browse Skills</a>
+          <a href="offer-skill.html">Offer a Skill</a>
+          <a href="contact.html" class="active">Contact</a>
+        </nav>
+        <div class="nav-side">
+          <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode">
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4" /><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" /></svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z" /></svg>
+          </button>
+          <a class="btn btn-secondary nav-cta" href="offer-skill.html">Offer a Skill</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="page-shell" id="main">
+      <section class="container">
+        <div class="page-intro fade-in" style="margin-left:auto;margin-right:auto;text-align:center;">
+          <p class="eyebrow">Let's talk</p>
+          <h1>We'd love to hear from you.</h1>
+          <p>Questions about SkillSwap? Share them with our team and we'll get back to you soon.</p>
+        </div>
+
+        <div class="contact-info-grid fade-in delay-1">
+          <div class="contact-info-card">
+            <div class="card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z" opacity="0" /><path d="M22 6 12 13 2 6" /><path d="M2 6h20v12H2z" /></svg>
+            </div>
+            <h4>Email</h4>
+            <p>hello@campusskillswap.edu</p>
+          </div>
+          <div class="contact-info-card">
+            <div class="card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" /><polyline points="12 7 12 12 16 14" /></svg>
+            </div>
+            <h4>Response time</h4>
+            <p>Usually within one business day</p>
+          </div>
+          <div class="contact-info-card">
+            <div class="card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0Z" /><circle cx="12" cy="10" r="3" /></svg>
+            </div>
+            <h4>Based on campus</h4>
+            <p>Run by students, for students</p>
+          </div>
+        </div>
+
+        <div style="max-width:620px;margin:0 auto;">
+          <div class="form-card fade-in delay-2" id="contactFormCard">
+            <span id="contactFormError" class="error form-error-banner" role="alert"></span>
+
+            <form id="contactForm" class="contact-form" novalidate>
+              <div class="field">
+                <label for="contactName">Your name</label>
+                <input id="contactName" type="text" placeholder="Jordan Reyes" />
+                <span id="contactNameError" class="error">Please enter your name.</span>
+              </div>
+
+              <div class="field">
+                <label for="contactEmailField">Email address</label>
+                <input id="contactEmailField" type="email" placeholder="you@university.edu" />
+                <span id="contactEmailFieldError" class="error">Please enter a valid email.</span>
+              </div>
+
+              <div class="field">
+                <label for="contactMessage">Message</label>
+                <textarea id="contactMessage" rows="5" placeholder="How can we help?"></textarea>
+                <span id="contactMessageError" class="error">Please enter a message.</span>
+              </div>
+
+              <button type="submit" id="contactSubmitBtn" class="btn btn-primary btn-block">Send message</button>
+            </form>
+          </div>
+
+          <div class="form-card success-card fade-in" id="contactSuccessMessage" role="status" aria-live="polite">
+            <div class="success-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg>
+            </div>
+            <h3>Message sent</h3>
+            <p>Thanks! Your message has been sent — our team will follow up soon.</p>
+            <button type="button" id="contactAnotherBtn" class="btn btn-secondary">Send another message</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a class="brand" href="index.html">
+              <span class="brand-mark">
+                <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 12a8 8 0 0 1 14.2-5" /><path d="M18 3v4h-4" /><path d="M20 12a8 8 0 0 1-14.2 5" /><path d="M6 21v-4h4" />
+                </svg>
+              </span>
+              Campus SkillSwap
+            </a>
+            <p>A student-run exchange where knowledge is the only currency.</p>
+          </div>
+          <div class="footer-col">
+            <h4>About</h4>
+            <span>Our mission</span>
+            <span>How it works</span>
+            <span>Campus partners</span>
+          </div>
+          <div class="footer-col">
+            <h4>Quick Links</h4>
+            <a href="browse-skills.html">Browse Skills</a>
+            <a href="offer-skill.html">Offer a Skill</a>
+            <a href="contact.html">Contact</a>
+          </div>
+          <div class="footer-col">
+            <h4>GitHub</h4>
+            <a href="https://github.com" target="_blank" rel="noopener">Project repo</a>
+            <a href="https://github.com" target="_blank" rel="noopener">Report an issue</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>© 2026 Campus SkillSwap</p>
+          <a href="contact.html">Contact us</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="js/theme.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
